@@ -1,0 +1,70 @@
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fdf6f9;   /* soft light pink background */
+}
+
+/* Header Styling */
+header {
+    background: linear-gradient(to right, #b24592, #f15f79); /* pink-purple gradient */
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Header Name */
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+/* Section Styling */
+section {
+    padding: 25px;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Section Headings */
+section h2 {
+    color: #b24592;
+    border-bottom: 2px solid #f15f79;
+    padding-bottom: 5px;
+}
+
+/* Skills List */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #b24592;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Hover Effect for Sections */
+section:hover {
+    transform: scale(1.02);
+    transition: 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
